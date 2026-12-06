@@ -79,6 +79,12 @@ const OCCASIONS = {
     blurb: 'Wax-sealed menus, layered table settings and statement florals. Elegant details for the day you’ve been dreaming about.',
     type: 'wedding',
   },
+  holidays: {
+    photos: ['24-holiday-hallway-lights', '25-holiday-velvet-lounge', '26-holiday-floating-ornament'],
+    title: 'Deck the <span class="script">halls</span>',
+    blurb: 'Glowing light tunnels, velvet-draped lounges, snowy pines and ornaments that float mid-air. Holiday parties that feel like stepping into a winter wonderland.',
+    type: 'holiday',
+  },
 };
 const pickerTabs = document.querySelector('[data-picker-tabs]');
 if (pickerTabs) {

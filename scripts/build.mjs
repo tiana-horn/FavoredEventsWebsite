@@ -28,6 +28,7 @@ const CATEGORIES = [
   { name: 'Birthdays', slug: 'birthdays' },
   { name: 'Baby Showers', slug: 'baby-showers' },
   { name: 'Proposals & Weddings', slug: 'proposals-weddings' },
+  { name: 'Holidays', slug: 'holidays' },
 ];
 const slugFor = (name) => CATEGORIES.find((c) => c.name === name).slug;
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');

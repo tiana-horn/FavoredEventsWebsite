@@ -1,7 +1,7 @@
 import { PORTFOLIO, pictureHTML } from './media.js';
 import { swapAnimate, onSwipe, trapFocus } from './ui.js';
 
-const SLUGS = ['all', 'graduations', 'birthdays', 'baby-showers', 'proposals-weddings'];
+const SLUGS = ['all', 'graduations', 'birthdays', 'baby-showers', 'proposals-weddings', 'holidays'];
 const filters = document.querySelector('[data-filters]');
 const status = document.querySelector('[data-filter-status]');
 const items = [...document.querySelectorAll('.masonry__item')];
@@ -43,7 +43,7 @@ const counter = lb.querySelector('[data-lb-counter]');
 const caption = lb.querySelector('[data-lb-caption]');
 const category = lb.querySelector('[data-lb-category]');
 const cta = lb.querySelector('[data-lb-cta]');
-const TYPE_FOR = { graduations: 'graduation', birthdays: 'birthday', 'baby-showers': 'baby-shower', 'proposals-weddings': 'proposal' };
+const TYPE_FOR = { graduations: 'graduation', birthdays: 'birthday', 'baby-showers': 'baby-shower', 'proposals-weddings': 'proposal', holidays: 'holiday' };
 let order = [];
 let pos = 0;
 let opener = null;

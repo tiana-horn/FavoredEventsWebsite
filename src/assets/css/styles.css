@@ -750,3 +750,13 @@ html:not(.js) .js-only { display: none !important; }
 .site-nav ul { list-style: none; margin: 0; padding: 0; }
 .slide picture, .arch > picture, .bento__item picture, .touch__media picture, .occasion__media picture,
 .panel__media picture, .cta-card__media picture { width: 100%; height: 100%; }
+.hero__swap.script { font-weight: 600; letter-spacing: -0.01em; }
+.occasion--wide { grid-column: 1 / -1; }
+.occasion--wide .occasion__card { display: flex; align-items: center; }
+.occasion--wide .occasion__media { width: 72px; aspect-ratio: 1; flex: none; font-size: 1.8rem; }
+.collage .polaroid--me { width: 52%; }
+.collage .polaroid--me img { object-position: center 30%; }
+.hero__swap.script {
+  background: linear-gradient(var(--blush), var(--blush)) 0 100% / 100% .3em no-repeat;
+  line-height: 1; padding: 0 .08em .02em;
+}

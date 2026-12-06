@@ -56,6 +56,11 @@
                 <span class="occasion__check" aria-hidden="true">✓</span>
               </label>
               <label class="occasion">
+                <input type="radio" name="event_type" value="Holiday" data-slug="holiday">
+                <span class="occasion__card"><span class="occasion__media"><img src="/images/24-holiday-hallway-lights.jpg" alt="" sizes="(min-width: 640px) 220px, 45vw"></span><span class="occasion__label">Holiday</span></span>
+                <span class="occasion__check" aria-hidden="true">✓</span>
+              </label>
+              <label class="occasion occasion--wide">
                 <input type="radio" name="event_type" value="Something else" data-slug="other">
                 <span class="occasion__card"><span class="occasion__media occasion__media--other" aria-hidden="true">✦</span><span class="occasion__label">Something else</span></span>
                 <span class="occasion__check" aria-hidden="true">✓</span>
@@ -92,10 +97,10 @@
                 <label for="budget">Estimated budget <span class="optional">(optional)</span></label>
                 <select class="input" id="budget" name="budget">
                   <option value="">Choose one</option>
-                  <option>[RANGE 1]</option>
-                  <option>[RANGE 2]</option>
-                  <option>[RANGE 3]</option>
-                  <option>[RANGE 4]</option>
+                  <option>$500 – $1,000</option>
+                  <option>$1,000 – $3,000</option>
+                  <option>$3,000 – $10,000</option>
+                  <option>$10,000+</option>
                   <option>Not sure yet</option>
                 </select>
               </div>
