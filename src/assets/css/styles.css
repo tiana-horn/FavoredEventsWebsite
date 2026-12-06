@@ -760,3 +760,8 @@ html:not(.js) .js-only { display: none !important; }
   background: linear-gradient(var(--blush), var(--blush)) 0 100% / 100% .3em no-repeat;
   line-height: 1; padding: 0 .08em .02em;
 }
+.review__quote { font-size: clamp(1.2rem, 2.1vw, 1.65rem); line-height: 1.45; }
+.review { min-height: 22rem; display: flex; flex-direction: column; justify-content: center; }
+@media (max-width: 639px) { .review { min-height: 30rem; } }
+.review__quote::before { height: auto; font-size: 4.5rem; line-height: 1; margin-bottom: -1.2rem; }
+.review__quote::before { content: '✦'; font-family: var(--font-body); font-style: normal; font-size: 2rem; margin-bottom: 14px; }
