@@ -1,0 +1,125 @@
+<!--{
+  "title": "Services | Favored Events",
+  "description": "Event styling packages for graduations, birthdays, baby showers, proposals and weddings, plus extras like balloon garlands, backdrops, florals, marquee letters and custom signage.",
+  "path": "/services/",
+  "nav": "services",
+  "script": "services"
+}-->
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Services</p>
+    <h1 class="display h1">Styled for <span class="script">every</span> occasion</h1>
+    <p class="lede">Every package includes design, delivery, full setup and breakdown. Pick your occasion, then add the extras that make it yours.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0" aria-label="Packages by occasion">
+  <div class="container">
+    <div class="tabs__list" role="tablist" aria-label="Occasions" data-service-tabs>
+      <button class="chip" type="button" role="tab" id="svc-graduations" aria-controls="svc-panel" aria-selected="true" data-service="graduations">Graduations</button>
+      <button class="chip" type="button" role="tab" id="svc-birthdays" aria-controls="svc-panel" aria-selected="false" tabindex="-1" data-service="birthdays">Birthdays</button>
+      <button class="chip" type="button" role="tab" id="svc-baby-showers" aria-controls="svc-panel" aria-selected="false" tabindex="-1" data-service="baby-showers">Baby Showers</button>
+      <button class="chip" type="button" role="tab" id="svc-proposals" aria-controls="svc-panel" aria-selected="false" tabindex="-1" data-service="proposals">Proposals</button>
+      <button class="chip" type="button" role="tab" id="svc-weddings" aria-controls="svc-panel" aria-selected="false" tabindex="-1" data-service="weddings">Weddings</button>
+    </div>
+    <div class="panel" id="svc-panel" role="tabpanel" aria-labelledby="svc-graduations" data-service-panel>
+      <div class="panel__media" data-svc-media>
+        <img src="/images/10-graduation-caps-balloon-garland.jpg" alt="Graduation caps hanging from the ceiling beside a purple balloon garland" sizes="(min-width: 900px) 600px, 100vw">
+      </div>
+      <div class="panel__body">
+        <h2 class="panel__title" data-svc-title>Graduations</h2>
+        <p class="muted" data-svc-desc>From the backyard grad party to the big hall celebration, we style a space that’s as proud of them as you are.</p>
+        <ul class="sparkle-list" data-svc-bullets>
+          <li>Balloon garlands in school colors</li>
+          <li>Photo backdrop with custom name or year signage</li>
+          <li>Themed tablescapes, place cards and centerpieces</li>
+        </ul>
+        <p class="panel__price"><span class="muted">Packages from</span> <strong data-svc-price>[PRICE]</strong></p>
+        <div><a class="btn" href="/inquire/?type=graduation" data-svc-link>Plan this <span aria-hidden="true">→</span></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0" aria-labelledby="extras-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Build your look</p>
+        <h2 class="display h2" id="extras-title">Add the <span class="script">extras</span></h2>
+        <p class="lede">Tap everything you want in the mix. We’ll bring your picks straight into your inquiry.</p>
+      </div>
+    </div>
+    <div class="extras__grid">
+      <div class="extras__chips" role="group" aria-label="Extras" data-extras>
+        <button class="chip extra-chip" type="button" aria-pressed="false" data-addon="Balloon garland">Balloon garland</button>
+        <button class="chip extra-chip" type="button" aria-pressed="false" data-addon="Draped backdrop">Draped backdrop</button>
+        <button class="chip extra-chip" type="button" aria-pressed="false" data-addon="Floral centerpieces">Floral centerpieces</button>
+        <button class="chip extra-chip" type="button" aria-pressed="false" data-addon="Custom signage">Custom signage</button>
+        <button class="chip extra-chip" type="button" aria-pressed="false" data-addon="Marquee letters">Marquee letters</button>
+        <button class="chip extra-chip" type="button" aria-pressed="false" data-addon="Photo backdrop">Photo backdrop</button>
+        <button class="chip extra-chip" type="button" aria-pressed="false" data-addon="Printed menus & programs">Printed menus &amp; programs</button>
+        <button class="chip extra-chip" type="button" aria-pressed="false" data-addon="Custom stickers & labels">Custom stickers &amp; labels</button>
+        <button class="chip extra-chip" type="button" aria-pressed="false" data-addon="Candlelight & lamps">Candlelight &amp; lamps</button>
+      </div>
+      <aside class="summary-card on-dark" aria-labelledby="summary-title">
+        <h3 class="visually-hidden" id="summary-title">Your extras</h3>
+        <p class="summary-card__count" aria-live="polite"><strong data-extras-count>0</strong> <span data-extras-label>extras picked</span></p>
+        <ul data-extras-list><li class="empty">Nothing yet. Tap a few!</li></ul>
+        <div class="summary-card__actions">
+          <a class="btn btn--gold btn--sm" href="/inquire/" data-extras-go>Add to my inquiry <span aria-hidden="true">→</span></a>
+          <button class="text-link" type="button" data-extras-clear>Clear all</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0" aria-labelledby="faq-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Good questions</p>
+        <h2 class="display h2" id="faq-title">The <span class="script">FAQ</span></h2>
+      </div>
+    </div>
+    <div class="faq" data-faq>
+      <div class="faq__item">
+        <h3 class="faq__q"><button class="faq__btn" type="button" aria-expanded="true" aria-controls="faq-1" id="faq-btn-1">How far in advance should I book?<span class="faq__icon" aria-hidden="true">+</span></button></h3>
+        <div class="faq__a" id="faq-1" role="region" aria-labelledby="faq-btn-1"><p>For most events, 4 to 8 weeks ahead is ideal. Weddings and peak-season weekends book faster, so reach out as soon as you have a date. Last-minute? Ask anyway; we’ll tell you honestly what’s possible.</p></div>
+      </div>
+      <div class="faq__item">
+        <h3 class="faq__q"><button class="faq__btn" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">Do you handle setup and breakdown?<span class="faq__icon" aria-hidden="true">+</span></button></h3>
+        <div class="faq__a" id="faq-2" role="region" aria-labelledby="faq-btn-2" hidden><p>Always. Delivery, setup and breakdown are included with every booking, so you can show up, celebrate and leave the rest to us.</p></div>
+      </div>
+      <div class="faq__item">
+        <h3 class="faq__q"><button class="faq__btn" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">Can you match a theme or color palette?<span class="faq__icon" aria-hidden="true">+</span></button></h3>
+        <div class="faq__a" id="faq-3" role="region" aria-labelledby="faq-btn-3" hidden><p>That’s our favorite part. Send your colors, a theme, or even a single screenshot you love, and we’ll design the backdrop, tablescape and details around it.</p></div>
+      </div>
+      <div class="faq__item">
+        <h3 class="faq__q"><button class="faq__btn" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-btn-4">Do you travel to my venue?<span class="faq__icon" aria-hidden="true">+</span></button></h3>
+        <div class="faq__a" id="faq-4" role="region" aria-labelledby="faq-btn-4" hidden><p>Yes. We style homes, backyards, event halls, restaurants and more. Travel outside our local area may include a delivery fee, which we’ll include in your quote.</p></div>
+      </div>
+      <div class="faq__item">
+        <h3 class="faq__q"><button class="faq__btn" type="button" aria-expanded="false" aria-controls="faq-5" id="faq-btn-5">How do payments and deposits work?<span class="faq__icon" aria-hidden="true">+</span></button></h3>
+        <div class="faq__a" id="faq-5" role="region" aria-labelledby="faq-btn-5" hidden><p>A deposit secures your date, and the balance is due before the event. You’ll get all the details with your custom quote.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section--tight" style="padding-top:0">
+  <div class="container">
+    <div class="cta-card">
+      <div class="cta-card__body">
+        <p class="eyebrow">Ready when you are</p>
+        <h2 class="display h2">Let’s style your <span class="script">day.</span></h2>
+        <p class="lede">Tell us the date and the vibe. We reply within 3 business days.</p>
+        <a class="btn" href="/inquire/">Let’s plan it <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="cta-card__media">
+        <img src="/images/16-long-table-ivy-centerpieces.jpg" alt="Long table with ivy and white floral centerpieces" sizes="(min-width: 900px) 480px, 100vw">
+      </div>
+    </div>
+  </div>
+</section>

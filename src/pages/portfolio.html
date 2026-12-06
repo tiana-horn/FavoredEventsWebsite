@@ -1,0 +1,59 @@
+<!--{
+  "title": "Portfolio | Favored Events",
+  "description": "Browse Favored Events baby showers, birthdays, graduations, proposals and weddings: backdrops, balloon garlands, florals, tablescapes and custom details.",
+  "path": "/portfolio/",
+  "nav": "portfolio",
+  "script": "portfolio"
+}-->
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Portfolio</p>
+    <h1 class="display h1">The <span class="script">favored</span> files</h1>
+    <p class="lede">Real events, real details. Tap any photo for a closer look, and if something catches your eye, we can make it yours.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0" aria-label="Photo gallery">
+  <div class="container">
+    <div class="chip-row filters js-only" role="group" aria-label="Filter by occasion" data-filters>
+      <!-- @portfolio-filters -->
+    </div>
+    <p class="visually-hidden" aria-live="polite" data-filter-status></p>
+    <ul class="masonry" data-masonry>
+      <!-- @portfolio-grid -->
+    </ul>
+  </div>
+</section>
+
+<section class="section--tight" style="padding-top:0">
+  <div class="container">
+    <div class="cta-card">
+      <div class="cta-card__body">
+        <p class="eyebrow">Saw something you love?</p>
+        <h2 class="display h2">Let’s make it <span class="script">yours.</span></h2>
+        <p class="lede">Every setup is styled around your colors, your theme and your people. Send us the look you love and we’ll take it from there.</p>
+        <a class="btn" href="/inquire/">Start an inquiry <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="cta-card__media">
+        <img src="/images/07-sage-drape-photo-backdrop.jpg" alt="Sage green draped photo backdrop with white florals" sizes="(min-width: 900px) 480px, 100vw">
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="lightbox on-dark" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden data-lightbox>
+  <div class="lightbox__top">
+    <p class="lightbox__counter" data-lb-counter>1 / 23</p>
+    <button class="icon-btn" type="button" data-lb-close aria-label="Close photo viewer"><span aria-hidden="true">×</span></button>
+  </div>
+  <div class="lightbox__stage">
+    <button class="icon-btn lightbox__prev" type="button" data-lb-prev aria-label="Previous photo"><span aria-hidden="true">←</span></button>
+    <figure class="lightbox__figure" data-lb-figure></figure>
+    <button class="icon-btn lightbox__next" type="button" data-lb-next aria-label="Next photo"><span aria-hidden="true">→</span></button>
+  </div>
+  <div class="lightbox__bottom">
+    <span class="pill pill--blush" data-lb-category></span>
+    <p class="lightbox__caption" data-lb-caption></p>
+    <a class="btn btn--gold btn--sm" href="/inquire/" data-lb-cta>I want this look <span aria-hidden="true">→</span></a>
+  </div>
+</div>

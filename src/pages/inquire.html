@@ -1,0 +1,233 @@
+<!--{
+  "title": "Inquire | Favored Events",
+  "description": "Tell Favored Events about your celebration. A quick four-step inquiry: occasion, details, vibe and contact info. We reply within 3 business days.",
+  "path": "/inquire/",
+  "nav": "inquire",
+  "script": "inquire"
+}-->
+<section class="inquire">
+  <div class="container inquire__grid">
+    <div>
+      <div class="inquire__head">
+        <p class="eyebrow">Inquire</p>
+        <h1 class="display h1">Let’s plan <span class="script">it.</span></h1>
+        <p class="lede">Four quick steps, about two minutes. The more you share, the better your ideas and quote will be.</p>
+      </div>
+
+      <div class="form-card" data-form-card>
+        <div class="js-only">
+          <div class="progress" aria-hidden="true"><div class="progress__bar" data-progress></div></div>
+          <ol class="step-pills" aria-label="Form steps">
+            <li><button class="step-pill" type="button" data-goto="1" aria-current="step">1. Occasion</button></li>
+            <li><button class="step-pill" type="button" data-goto="2" disabled>2. Details</button></li>
+            <li><button class="step-pill" type="button" data-goto="3" disabled>3. Vibe</button></li>
+            <li><button class="step-pill" type="button" data-goto="4" disabled>4. You</button></li>
+          </ol>
+        </div>
+
+        <form id="inquiry" action="https://formspree.io/f/xwlbkopb" method="POST" novalidate>
+          <fieldset class="form-step" data-step="1" tabindex="-1">
+            <legend class="display h3 form-step__title">What are we celebrating?</legend>
+            <p class="form-step__intro">Pick one to get started.</p>
+            <div class="occasions" id="occasion-group" aria-describedby="err-event_type">
+              <label class="occasion">
+                <input type="radio" name="event_type" value="Graduation" data-slug="graduation" required>
+                <span class="occasion__card"><span class="occasion__media"><img src="/images/10-graduation-caps-balloon-garland.jpg" alt="" sizes="(min-width: 640px) 220px, 45vw"></span><span class="occasion__label">Graduation</span></span>
+                <span class="occasion__check" aria-hidden="true">✓</span>
+              </label>
+              <label class="occasion">
+                <input type="radio" name="event_type" value="Birthday" data-slug="birthday">
+                <span class="occasion__card"><span class="occasion__media"><img src="/images/14-sweetheart-table-gold-thrones.jpg" alt="" sizes="(min-width: 640px) 220px, 45vw"></span><span class="occasion__label">Birthday</span></span>
+                <span class="occasion__check" aria-hidden="true">✓</span>
+              </label>
+              <label class="occasion">
+                <input type="radio" name="event_type" value="Baby shower" data-slug="baby-shower">
+                <span class="occasion__card"><span class="occasion__media"><img src="/images/20-basketball-shower-long-table.jpg" alt="" sizes="(min-width: 640px) 220px, 45vw"></span><span class="occasion__label">Baby shower</span></span>
+                <span class="occasion__check" aria-hidden="true">✓</span>
+              </label>
+              <label class="occasion">
+                <input type="radio" name="event_type" value="Proposal" data-slug="proposal">
+                <span class="occasion__card"><span class="occasion__media"><img src="/images/18-marry-me-marquee-letters.jpg" alt="" sizes="(min-width: 640px) 220px, 45vw"></span><span class="occasion__label">Proposal</span></span>
+                <span class="occasion__check" aria-hidden="true">✓</span>
+              </label>
+              <label class="occasion">
+                <input type="radio" name="event_type" value="Wedding" data-slug="wedding">
+                <span class="occasion__card"><span class="occasion__media"><img src="/images/05-wedding-menu-green-table.jpg" alt="" sizes="(min-width: 640px) 220px, 45vw"></span><span class="occasion__label">Wedding</span></span>
+                <span class="occasion__check" aria-hidden="true">✓</span>
+              </label>
+              <label class="occasion">
+                <input type="radio" name="event_type" value="Something else" data-slug="other">
+                <span class="occasion__card"><span class="occasion__media occasion__media--other" aria-hidden="true">✦</span><span class="occasion__label">Something else</span></span>
+                <span class="occasion__check" aria-hidden="true">✓</span>
+              </label>
+            </div>
+            <p class="step-error" id="err-event_type" hidden>Pick one to keep going</p>
+          </fieldset>
+
+          <fieldset class="form-step" data-step="2" tabindex="-1">
+            <legend class="display h3 form-step__title">The details</legend>
+            <p class="form-step__intro">When and where is the party?</p>
+            <div class="fields">
+              <div class="field">
+                <label for="event_date">Event date</label>
+                <input class="input" type="date" id="event_date" name="event_date" required aria-describedby="err-event_date">
+                <p class="field-error" id="err-event_date" hidden></p>
+              </div>
+              <div class="field">
+                <label for="guest_count">Guest count <span class="optional">(optional)</span></label>
+                <select class="input" id="guest_count" name="guest_count">
+                  <option value="">Choose one</option>
+                  <option>Under 25</option>
+                  <option>25-50</option>
+                  <option>51-100</option>
+                  <option>101-150</option>
+                  <option>150+</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="venue">Venue &amp; city <span class="optional">(optional)</span></label>
+                <input class="input" type="text" id="venue" name="venue" autocomplete="off" placeholder="e.g. My backyard, Atlanta">
+              </div>
+              <div class="field">
+                <label for="budget">Estimated budget <span class="optional">(optional)</span></label>
+                <select class="input" id="budget" name="budget">
+                  <option value="">Choose one</option>
+                  <option>[RANGE 1]</option>
+                  <option>[RANGE 2]</option>
+                  <option>[RANGE 3]</option>
+                  <option>[RANGE 4]</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-step" data-step="3" tabindex="-1">
+            <legend class="display h3 form-step__title">The vibe</legend>
+            <p class="form-step__intro">Everything here is optional, but it helps us dream.</p>
+            <div class="fields">
+              <fieldset class="field field--full">
+                <legend class="group-label">What do you want in the mix?</legend>
+                <div class="check-chips">
+                  <label class="check-chip"><input type="checkbox" name="services" value="Backdrop & draping"><span>Backdrop &amp; draping</span></label>
+                  <label class="check-chip"><input type="checkbox" name="services" value="Balloon garland"><span>Balloon garland</span></label>
+                  <label class="check-chip"><input type="checkbox" name="services" value="Centerpieces & florals"><span>Centerpieces &amp; florals</span></label>
+                  <label class="check-chip"><input type="checkbox" name="services" value="Tablescape & linens"><span>Tablescape &amp; linens</span></label>
+                  <label class="check-chip"><input type="checkbox" name="services" value="Custom signage"><span>Custom signage</span></label>
+                  <label class="check-chip"><input type="checkbox" name="services" value="Marquee letters"><span>Marquee letters</span></label>
+                  <label class="check-chip"><input type="checkbox" name="services" value="Printed menus & programs"><span>Printed menus &amp; programs</span></label>
+                  <label class="check-chip"><input type="checkbox" name="services" value="Full-service styling"><span>Full-service styling</span></label>
+                </div>
+              </fieldset>
+              <fieldset class="field field--full">
+                <legend class="group-label">Your colors</legend>
+                <div class="swatches">
+                  <label class="swatch"><input type="checkbox" name="colors" value="Blush"><span class="swatch__dot" style="--c:#F4C6D0" aria-hidden="true"></span><span class="swatch__name">Blush</span></label>
+                  <label class="swatch"><input type="checkbox" name="colors" value="Gold"><span class="swatch__dot" style="--c:#C99A3D" aria-hidden="true"></span><span class="swatch__name">Gold</span></label>
+                  <label class="swatch"><input type="checkbox" name="colors" value="Black"><span class="swatch__dot" style="--c:#141414;--check:#C99A3D" aria-hidden="true"></span><span class="swatch__name">Black</span></label>
+                  <label class="swatch"><input type="checkbox" name="colors" value="White"><span class="swatch__dot" style="--c:#FFFFFF" aria-hidden="true"></span><span class="swatch__name">White</span></label>
+                  <label class="swatch"><input type="checkbox" name="colors" value="Sage"><span class="swatch__dot" style="--c:#A9B89A" aria-hidden="true"></span><span class="swatch__name">Sage</span></label>
+                  <label class="swatch"><input type="checkbox" name="colors" value="Lavender"><span class="swatch__dot" style="--c:#C7B5E3" aria-hidden="true"></span><span class="swatch__name">Lavender</span></label>
+                  <label class="swatch"><input type="checkbox" name="colors" value="Orange"><span class="swatch__dot" style="--c:#EE8A3C" aria-hidden="true"></span><span class="swatch__name">Orange</span></label>
+                  <label class="swatch"><input type="checkbox" name="colors" value="Red"><span class="swatch__dot" style="--c:#C8312E;--check:#FFFFFF" aria-hidden="true"></span><span class="swatch__name">Red</span></label>
+                </div>
+              </fieldset>
+              <div class="field">
+                <label for="theme">Theme in a few words <span class="optional">(optional)</span></label>
+                <input class="input" type="text" id="theme" name="theme" placeholder="e.g. Born to Ball, garden party">
+              </div>
+              <div class="field">
+                <label for="inspiration_link">Inspiration link <span class="optional">(optional)</span></label>
+                <input class="input" type="url" id="inspiration_link" name="inspiration_link" placeholder="Pinterest board, Instagram post…" aria-describedby="err-inspiration_link">
+                <p class="field-error" id="err-inspiration_link" hidden></p>
+              </div>
+              <div class="field field--full">
+                <label for="message">Anything else? <span class="optional">(optional)</span></label>
+                <textarea class="input" id="message" name="message" rows="4" placeholder="Must-haves, guest of honor, surprises…"></textarea>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-step" data-step="4" tabindex="-1">
+            <legend class="display h3 form-step__title">Last step: you!</legend>
+            <p class="form-step__intro">Where should we send ideas?</p>
+            <div class="fields">
+              <div class="field">
+                <label for="name">Full name</label>
+                <input class="input" type="text" id="name" name="name" autocomplete="name" required aria-describedby="err-name">
+                <p class="field-error" id="err-name" hidden></p>
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input class="input" type="email" id="email" name="email" autocomplete="email" required aria-describedby="err-email">
+                <p class="field-error" id="err-email" hidden></p>
+              </div>
+              <div class="field">
+                <label for="phone">Phone <span class="optional">(optional)</span></label>
+                <input class="input" type="tel" id="phone" name="phone" autocomplete="tel">
+              </div>
+              <div class="field">
+                <label for="referral">How did you find us? <span class="optional">(optional)</span></label>
+                <select class="input" id="referral" name="referral">
+                  <option value="">Choose one</option>
+                  <option>Instagram</option>
+                  <option>TikTok</option>
+                  <option>Facebook</option>
+                  <option>Friend or family</option>
+                  <option>Google</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <p class="form-summary js-only" data-summary><strong>Your event:</strong> <span data-summary-text></span></p>
+          </fieldset>
+
+          <div class="honeypot" aria-hidden="true">
+            <label for="_gotcha">Leave this empty</label>
+            <input type="text" id="_gotcha" name="_gotcha" tabindex="-1" autocomplete="off">
+          </div>
+          <input type="hidden" name="_subject" value="New inquiry from Favored Events website">
+
+          <div id="form-error" class="form-error" role="alert" hidden>Your message was not sent. Please try again, or email me at <a href="mailto:tiana.horn@gmail.com">tiana.horn@gmail.com</a></div>
+
+          <div class="form-nav js-only">
+            <button class="btn btn--light" type="button" data-back hidden><span aria-hidden="true">←</span> Back</button>
+            <div class="form-nav__right">
+              <button class="btn" type="button" data-next>Next <span aria-hidden="true">→</span></button>
+              <button class="btn" type="submit" data-send hidden>Send it ✦</button>
+            </div>
+          </div>
+          <noscript><div class="no-js-send"><button class="btn" type="submit">Send it ✦</button></div></noscript>
+        </form>
+
+        <div class="success" id="form-success" hidden tabindex="-1" aria-labelledby="success-title">
+          <div class="success__sparkles" aria-hidden="true"><span>✦</span><span>✦</span><span>✦</span></div>
+          <h2 class="display h2" id="success-title" tabindex="-1">Thank you — we got your <span class="script">inquiry</span></h2>
+          <p class="pill pill--blush" data-success-summary></p>
+          <p>We reply within 3 business days.</p>
+          <div class="btn-row">
+            <a class="btn" href="/">Back to home</a>
+            <button class="btn btn--light" type="button" data-restart>Start another</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <aside class="aside" aria-label="What happens next">
+      <div class="arch"><img src="/images/22-basketball-centerpiece.jpg" alt="Painted basketball centerpiece with orange florals" sizes="340px"></div>
+      <div class="aside__card on-dark">
+        <h2 class="display">What happens <span class="script">next</span></h2>
+        <ol class="timeline">
+          <li>We review your details</li>
+          <li>We reply within 3 business days</li>
+          <li>We schedule a consultation</li>
+          <li>You receive a look-book and quote</li>
+        </ol>
+      </div>
+      <div class="aside__email">
+        <p class="muted">Prefer email?</p>
+        <a href="mailto:tiana.horn@gmail.com">tiana.horn@gmail.com</a>
+      </div>
+    </aside>
+  </div>
+</section>
