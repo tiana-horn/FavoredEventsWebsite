@@ -14,7 +14,7 @@ const SERVICES = {
     bullets: ['Themed backdrops and statement walls', 'Long-table styling with florals and candlelight', 'Monogrammed programs, menus and lampshades'],
   },
   'baby-showers': {
-    title: 'Baby Showers', photo: '20-basketball-shower-long-table', type: 'baby-shower', price: '$500',
+    title: 'Baby Showers', photo: '21-basketball-shower-place-setting', type: 'baby-shower', price: '$500',
     desc: 'Playful, personal and photo-ready. We turn your theme into a full experience, from the welcome sign to the last place card.',
     bullets: ['Custom welcome signage and chair stickers', 'Themed centerpieces and tablescapes', 'Balloon garlands and dessert-table styling'],
   },
