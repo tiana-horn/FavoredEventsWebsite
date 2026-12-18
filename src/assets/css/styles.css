@@ -675,6 +675,8 @@ html:not(.js) .js-only { display: none !important; }
   margin-top: 56px; padding-block: 24px 32px; border-top: 1px solid #2E2A28; color: #B9AFAA; font-size: .9rem;
 }
 
+.site-footer__credit { color: var(--cream); text-decoration: underline !important; text-underline-offset: 3px; text-decoration-color: var(--gold); }
+
 /* ---------- 404 ---------- */
 .not-found { text-align: center; padding-block: clamp(80px, 14vw, 160px); }
 .not-found .lede { margin: 20px auto 32px; }
