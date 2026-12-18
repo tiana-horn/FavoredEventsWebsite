@@ -56,7 +56,7 @@ const OCCASIONS = {
     type: 'graduation',
   },
   birthdays: {
-    photos: ['09-vinyl-record-wall-30th', '14-sweetheart-table-gold-thrones-cropped', '16-long-table-ivy-centerpieces'],
+    photos: ['09-vinyl-record-wall-30th', '14-sweetheart-table-gold-thrones-cropped', '16-long-table-ivy-centerpieces-cropped'],
     title: 'Another year, <span class="script">iconic</span>',
     blurb: 'Vinyl record walls, gold throne chairs, lush long tables and monogrammed everything. Whether it’s your 1st or your 50th, we make the milestone feel like one.',
     type: 'birthday',

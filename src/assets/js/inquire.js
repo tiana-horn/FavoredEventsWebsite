@@ -56,6 +56,8 @@ function validate(step) {
     const err = document.getElementById('err-event_date');
     if (!date.value) { setError(date, err, 'Pick your event date'); invalid.push(date); }
     else if (date.value < today()) { setError(date, err, 'That date has already passed. Pick an upcoming date'); invalid.push(date); }
+    const guests = fields.guest_count;
+    if (!guests.value) { setError(guests, document.getElementById('err-guest_count'), 'Choose your guest count'); invalid.push(guests); }
   }
   if (step === 3) {
     const link = fields.inspiration_link;

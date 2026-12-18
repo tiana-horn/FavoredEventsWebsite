@@ -79,8 +79,8 @@
                 <p class="field-error" id="err-event_date" hidden></p>
               </div>
               <div class="field">
-                <label for="guest_count">Guest count <span class="optional">(optional)</span></label>
-                <select class="input" id="guest_count" name="guest_count">
+                <label for="guest_count">Guest count</label>
+                <select class="input" id="guest_count" name="guest_count" required aria-describedby="err-guest_count">
                   <option value="">Choose one</option>
                   <option>Under 25</option>
                   <option>25-50</option>
@@ -88,6 +88,7 @@
                   <option>101-150</option>
                   <option>150+</option>
                 </select>
+                <p class="field-error" id="err-guest_count" hidden></p>
               </div>
               <div class="field">
                 <label for="venue">Venue &amp; city <span class="optional">(optional)</span></label>
