@@ -50,19 +50,19 @@ if (show) {
 // ---------- occasion picker ----------
 const OCCASIONS = {
   graduations: {
-    photos: ['03-math-theme-backdrop-centerpiece', '10-graduation-caps-balloon-garland', '02-graduation-diploma-table'],
+    photos: ['10-graduation-caps-balloon-garland', '03-math-theme-backdrop-centerpiece', '02-graduation-diploma-table'],
     title: 'Caps off to <span class="script">you</span>',
     blurb: 'Hanging caps, balloon garlands in school colors, diploma place cards and a backdrop made for the group photo. Your grad worked hard, and the party should show it.',
     type: 'graduation',
   },
   birthdays: {
-    photos: ['09-vinyl-record-wall-30th', '14-sweetheart-table-gold-thrones', '16-long-table-ivy-centerpieces'],
+    photos: ['09-vinyl-record-wall-30th', '14-sweetheart-table-gold-thrones-cropped', '16-long-table-ivy-centerpieces'],
     title: 'Another year, <span class="script">iconic</span>',
     blurb: 'Vinyl record walls, gold throne chairs, lush long tables and monogrammed everything. Whether it’s your 1st or your 50th, we make the milestone feel like one.',
     type: 'birthday',
   },
   'baby-showers': {
-    photos: ['22-basketball-centerpiece', '20-basketball-shower-long-table', '17-born-to-ball-chair-sticker'],
+    photos: ['22-basketball-centerpiece', '21-basketball-shower-place-setting', '17-born-to-ball-chair-sticker'],
     title: 'Welcome, <span class="script">little one</span>',
     blurb: 'Themes as fun as the parents-to-be, down to the custom chair stickers, painted centerpieces and menu cards. Born to Ball? Born to be favored.',
     type: 'baby-shower',
@@ -74,7 +74,7 @@ const OCCASIONS = {
     type: 'proposal',
   },
   weddings: {
-    photos: ['05-wedding-menu-green-table', '15-green-gold-table-setting', '13-tall-hydrangea-centerpiece'],
+    photos: ['15-green-gold-table-setting', '05-wedding-menu-green-table', '13-tall-hydrangea-centerpiece'],
     title: 'Happily <span class="script">ever after</span>',
     blurb: 'Wax-sealed menus, layered table settings and statement florals. Elegant details for the day you’ve been dreaming about.',
     type: 'wedding',

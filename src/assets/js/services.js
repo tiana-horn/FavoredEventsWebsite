@@ -4,27 +4,27 @@ import { setupTabs, crossfade } from './ui.js';
 // ---------- occasion tabs ----------
 const SERVICES = {
   graduations: {
-    title: 'Graduations', photo: '10-graduation-caps-balloon-garland', type: 'graduation', price: '$500',
+    title: 'Graduations', photo: '10-graduation-caps-balloon-garland', type: 'graduation',
     desc: 'From the backyard grad party to the big hall celebration, we style a space that’s as proud of them as you are.',
     bullets: ['Balloon garlands in school colors', 'Photo backdrop with custom name or year signage', 'Themed tablescapes, place cards and centerpieces'],
   },
   birthdays: {
-    title: 'Birthdays', photo: '14-sweetheart-table-gold-thrones', type: 'birthday', price: '$500',
+    title: 'Birthdays', photo: '14-sweetheart-table-gold-thrones-cropped', type: 'birthday',
     desc: 'Milestones deserve a moment. Think statement walls, throne chairs, monogrammed details and a table everyone wants a photo of.',
     bullets: ['Themed backdrops and statement walls', 'Long-table styling with florals and candlelight', 'Monogrammed programs, menus and lampshades'],
   },
   'baby-showers': {
-    title: 'Baby Showers', photo: '21-basketball-shower-place-setting', type: 'baby-shower', price: '$500',
+    title: 'Baby Showers', photo: '21-basketball-shower-place-setting', type: 'baby-shower',
     desc: 'Playful, personal and photo-ready. We turn your theme into a full experience, from the welcome sign to the last place card.',
     bullets: ['Custom welcome signage and chair stickers', 'Themed centerpieces and tablescapes', 'Balloon garlands and dessert-table styling'],
   },
   proposals: {
-    title: 'Proposals', photo: '18-marry-me-marquee-letters', type: 'proposal', price: '$1,000',
+    title: 'Proposals', photo: '18-marry-me-marquee-letters', type: 'proposal',
     desc: 'You bring the ring, we bring the setting. Romantic, private and ready the moment you walk in.',
     bullets: ['Light-up Marry Me marquee letters', 'Rose-framed and draped heart backdrops', 'Candles, petals and balloons for the big reveal'],
   },
   weddings: {
-    title: 'Weddings', photo: '05-wedding-menu-green-table', type: 'wedding', price: '$1,500',
+    title: 'Weddings', photo: '05-wedding-menu-green-table', type: 'wedding',
     desc: 'Elegant, layered tables and the custom details your guests will remember, styled to your palette from ceremony to reception.',
     bullets: ['Sweetheart and head-table styling', 'Wax-sealed menus and printed programs', 'Statement florals and centerpieces'],
   },
@@ -39,7 +39,6 @@ const { select } = setupTabs(tabs, (tab) => {
     panel.querySelector('[data-svc-media]').innerHTML = pictureHTML(s.photo, altFor(s.photo), '(min-width: 900px) 600px, 100vw');
     panel.querySelector('[data-svc-title]').textContent = s.title;
     panel.querySelector('[data-svc-desc]').textContent = s.desc;
-    panel.querySelector('[data-svc-price]').textContent = s.price;
     panel.querySelector('[data-svc-bullets]').innerHTML = s.bullets.map((b) => `<li>${b}</li>`).join('');
     panel.querySelector('[data-svc-link]').href = `/inquire/?type=${s.type}`;
   }, 180);

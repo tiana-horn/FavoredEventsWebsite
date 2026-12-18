@@ -67,10 +67,10 @@ async function buildImages() {
   await sharp(path.join(IMG_SRC, 'favored-events-logo.png')).resize({ width: 420 }).negate({ alpha: false }).png().toFile(path.join(IMG_OUT, 'logo-white-420.png'));
   // Open Graph image (1200x630)
   await sharp(path.join(IMG_SRC, '20-basketball-shower-long-table.jpg')).resize(1200, 630, { fit: 'cover' }).jpeg({ quality: 80 }).toFile(path.join(IMG_OUT, 'og.jpg'));
-  // Favicon / touch icon: black square with a gold sparkle
-  const sparkle = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#141414"/><path d="M32 8c2 13 11 22 24 24-13 2-22 11-24 24-2-13-11-22-24-24 13-2 22-11 24-24z" fill="#C99A3D"/></svg>`;
-  await writeFile(path.join(DIST, 'favicon.svg'), sparkle);
-  await sharp(Buffer.from(sparkle)).resize(180, 180).png().toFile(path.join(DIST, 'apple-touch-icon.png'));
+  // Favicon / touch icon: gold charger
+  const favicon = path.join(IMG_SRC, 'favicon-gold-charger.png');
+  await cp(favicon, path.join(DIST, 'favicon.png'));
+  await sharp(favicon).resize(180, 180, { kernel: 'lanczos3' }).png().toFile(path.join(DIST, 'apple-touch-icon.png'));
   return manifest;
 }
 
