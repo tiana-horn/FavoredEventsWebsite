@@ -677,6 +677,14 @@ html:not(.js) .js-only { display: none !important; }
 
 .site-footer__credit { color: var(--cream); text-decoration: underline !important; text-underline-offset: 3px; text-decoration-color: var(--gold); }
 
+/* ---------- legal pages ---------- */
+.legal { padding-block: 0 clamp(64px, 9vw, 120px); }
+.legal__body > * { max-width: 760px; }
+.legal__body > * + * { margin-top: 16px; }
+.legal__body h2 { margin-top: 44px; }
+.legal__body ul { padding-left: 1.2em; display: grid; gap: 10px; }
+.legal__body a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--gold); }
+
 /* ---------- 404 ---------- */
 .not-found { text-align: center; padding-block: clamp(80px, 14vw, 160px); }
 .not-found .lede { margin: 20px auto 32px; }
